@@ -170,3 +170,8 @@ dataset/onset_rule.py   attack detection used by onsets.py and build.py
 dataset/build.py        segments, silence, augmentation, mixing
 dataset/manifest.csv    manifest of the dataset used in the paper
 ```
+
+
+---
+
+Copyright (c) 2026 Hyewon Cho
