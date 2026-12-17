@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+librosa
+PyWavelets
+opencv-python
+numpy
+scipy
+soundfile
